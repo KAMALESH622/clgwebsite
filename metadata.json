@@ -1,0 +1,6 @@
+{
+  "name": "SMART CAMPUS",
+  "description": "College Management and Online Admission System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
